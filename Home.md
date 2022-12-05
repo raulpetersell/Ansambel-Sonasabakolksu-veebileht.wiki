@@ -3,6 +3,7 @@ Welcome to the Ansambel-Sonasabakolksu-veebileht wiki!
 See repostioorium koosneb:
 
 * [Veebileht](https://github.com/raulpetersell/Ansambel-Sonasabakolksu-veebileht)
+* [Tiimiliikmete nimekiri](https://github.com/raulpetersell/Ansambel-Sonasabakolksu-veebileht/wiki/Tiimiliikmed)
 
 mis tutvustab ansamblit Sõnasabakõlks, kus on tutvustatud ansambli koosseisu ning on ka pilte ansamblist.
 
